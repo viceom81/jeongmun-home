@@ -35,8 +35,11 @@
   <noscript><a class="btn" href="https://script.google.com/a/macros/jeongmun.sen.sc.kr/s/AKfycbxxMsGkGfp5hnHZePMjHzJwypXUlP-a1ZmvuBbbiGVjWGEp52MqgLHsZgAqGDn_t0d9/exec">업무 홈 열기</a></noscript>
 </div>
 <script>
+  var BASE = 'https://script.google.com/a/macros/jeongmun.sen.sc.kr/s/AKfycbxxMsGkGfp5hnHZePMjHzJwypXUlP-a1ZmvuBbbiGVjWGEp52MqgLHsZgAqGDn_t0d9/exec';
+  var qs = location.search && /^\?[A-Za-z0-9_=&%-]{1,120}$/.test(location.search) ? location.search : '';
+  var TARGET = BASE + qs;
   var APP = 'https://accounts.google.com/AccountChooser?hd=jeongmun.sen.sc.kr&continue=' +
-    encodeURIComponent('https://script.google.com/a/macros/jeongmun.sen.sc.kr/s/AKfycbxxMsGkGfp5hnHZePMjHzJwypXUlP-a1ZmvuBbbiGVjWGEp52MqgLHsZgAqGDn_t0d9/exec');
+    encodeURIComponent(TARGET);
   var ua = navigator.userAgent || '';
   var isKakao = /KAKAOTALK/i.test(ua);
   var isAndroid = /Android/i.test(ua);
